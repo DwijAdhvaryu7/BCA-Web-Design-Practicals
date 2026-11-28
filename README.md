@@ -29,3 +29,9 @@ Collection of BCA Web Design practical programs.
 - Create Name, Email and Phone Number fields.
 - Use the `required` attribute.
 - Validate the registration form using JavaScript.
+**Practical 5: Debugging Techniques**
+- Open an existing HTML/JavaScript program.
+- Use breakpoints and the Sources panel to debug the program.
+- Identify JavaScript errors using the Browser Console.
+- Correct errors and execute the program successfully.
+- Capture screenshots showing the errors and corrected output.
